@@ -1,0 +1,51 @@
+# ===========================================
+# GITIGNORE - BisindoTrans
+# ===========================================
+
+# Folder yang TIDAK di-upload
+# ---------------------------
+src/                    # Folder lama (sudah refactor ke bisindotrans/)
+model/                  # Model .pkl terlalu besar (~105 MB)
+output/                 # Hasil output evaluasi
+
+# Folder Data - SEMUA file besar
+Data/                   # Seluruh folder Data (corpus besar)
+data/                   # Jika pakai lowercase
+
+# Package Build
+# -------------
+*.egg-info/
+bisindo_trans.egg-info/
+dist/
+build/
+*.egg
+
+# Python Cache
+# ------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual Environment
+# -------------------
+venv/
+.venv/
+env/
+
+# IDE
+# ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+# --------
+.DS_Store
+Thumbs.db
+
+# Test files
+# ----------
+tes.py
+

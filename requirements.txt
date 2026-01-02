@@ -1,0 +1,12 @@
+# Core dependencies
+pandas>=1.5.0
+nltk>=3.8.0
+openpyxl>=3.0.0
+matplotlib>=3.5.0
+
+# Neural model dependencies (optional)
+torch>=2.0.0
+transformers>=4.30.0
+
+# Evaluation
+sacrebleu>=2.0.0
